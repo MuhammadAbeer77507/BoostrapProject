@@ -1,0 +1,36 @@
+.cont1bg{
+      
+    
+    background-image: url('background.jpg');
+    justify-content: center;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.img-fluid{
+      position: absolute;
+      top: -40px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: orange;
+      color: white;
+      border-radius: 50%;
+     
+      display: flex;
+      align-items: center;
+}
+
+  
+  .navmain {
+  display: flex;            /* required for flex */
+  flex-direction: column;   /* column layout */
+  width: 100vw;             /* full screen width */
+}
+
+.navmain > div {
+  width: 100%;              /* each child takes full width */
+}
+  .navmain{
+    flex: 1;
+  }
+
